@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Digital Question Paper Library</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+
+<!-- 🌌 Animated Background -->
+<div class="background">
+  <div class="gradient"></div>
+  <div class="particles"></div>
+
+  <!-- 🧊 Floating Cubes -->
+  <div class="cubes">
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <!-- 🔬 Floating Physics Words -->
+  <div class="physics-words">
+    <span>Pressure</span>
+    <span>Temperature</span>
+    <span>Volume</span>
+    <span>Test</span>
+    <span>Mass</span>
+    <span>Gravity</span>
+    <span>Pressure</span>
+    <span>Mass</span>
+    <span>Temperature</span>
+    <span>Gravity</span>
+    <span>Volume</span>
+    <span>Test</span>
+  </div>
+
+  <!-- 🫧 Floating Bubbles -->
+  <div class="bubbles">
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+</div>
+
+<header>
+  <h1>📚 Digital Question Paper Library</h1>
+  <p>Frontend-only production-grade experience (Hackathon Project)</p>
+</header>
+
+<!-- 📊 Animated Stats -->
+<section class="stats">
+  <div class="stat"><h2 id="totalPapers">0</h2><p>Papers</p></div>
+  <div class="stat"><h2 id="totalSubjects">0</h2><p>Subjects</p></div>
+  <div class="stat"><h2 id="totalCourses">0</h2><p>Courses</p></div>
+</section>
+
+<!-- 🔍 Controls -->
+<section class="controls">
+  <input id="search" placeholder="Search papers..." />
+  <select id="yearFilter">
+    <option value="">All Years</option>
+    <option>2024</option><option>2023</option><option>2022</option>
+  </select>
+
+  <select id="courseFilter">
+    <option value="">All Courses</option>
+    <option>BTech</option>
+    <option>BCA</option>
+    <option>MBA</option>
+  </select>
+</section>
+
+<!-- 📄 Papers Grid -->
+<main id="grid" class="grid"></main>
+
+<!-- 💬 Community Section -->
+<section class="community">
+  <h2>💬 Community Discussion</h2>
+  <div id="chatBox"></div>
+
+  <div class="chatInput">
+    <input id="chatText" placeholder="Ask about papers..." />
+    <button onclick="addMessage()">Send</button>
+  </div>
+</section>
+
+<!-- 📄 Modal -->
+<div id="modal" class="modal">
+  <div class="modalContent">
+    <span onclick="closeModal()" class="close">×</span>
+    <iframe id="pdfFrame"></iframe>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
